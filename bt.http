@@ -1,0 +1,6 @@
+@bt_HostAddress = https://localhost:5266
+
+GET {{bt_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
